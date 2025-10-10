@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/registration/regis.css">
+    <script src="./functions.js" defer></script>
 </head>
 
 <body>
@@ -14,22 +16,88 @@
         <a href="index.html">Tech</a>
         <a href="about-us.html">About Us</a>
         <a href="partners.html">Partners</a>
+
+        <div id="profileContainer">
+            <div class="icon-container">
+                <div id="profileIcon">
+                    <img id="avatarIcon" src="/images/default.heic" alt="avatar">
+                </div>
+            <div id="profileName">Profile</div>
+        </div>
+            <div id="profileMenu" style="display: none;">
+                <div class="exit-button profile-option" onclick="logout()"></div>
+            </div>
+            </div>
+
+        </div>
     </header>
 
         <section>
             <h2>Tech</h2>
-            <div class="card">
-                <h3>Innovation Powered by AI</h3>
-                <p>We leverage cutting-edge AI technologies to create innovative solutions for businesses. Our products include
-                    intelligent
-                    chatbots, data analytics systems, and process automation tools that help companies work smarter and faster.
-                </p>
+
+            <div class="ai">
+                <h3>The New AI</h3>
+                <p> Turn ideas into video with us!</p>
+                <a href="/ai.html" class="ai-button">Learn more</a>
             </div>
-            <div class="card">
-                <h3>Reporting AI Models</h3>
-                <p>Our mission is to blend technology and creativity to shape the future with our clients. Our AI models help
-                    automate reporting and decision-making processes.</p>
+
+        <h4>Latest News</h4>
+            <div class="news-grid">
+                
+                <div class="card">
+                    <img src="/images/ai-logo.jpg" alt="News">
+                    <div class="card-content">
+                        <div class="category">Product</div>
+                        <div class="title">Buy it in Eld22</div>
+                        <div class="date">Sep 22, 2025</div>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <img src="/images/ai-logo2.jpg" alt="News">
+                    <div class="card-content">
+                        <div class="category">Company</div>
+                        <div class="title">Turning idea into video with Eld22</div>
+                        <div class="date">Sep 20, 2025</div>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <img src="/images/logo.jpeg" alt="News">
+                    <div class="card-content">
+                        <div class="category">Product</div>
+                        <div class="title">More ways to work with your team and tools in Eld22</div>
+                        <div class="date">Sep 16, 2025</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/images/ai-logo4.jpg" alt="News">
+                    <div class="card-content">
+                        <div class="category">Company</div>
+                        <div class="title">Eld22 announce strategic partnership to deploy 10 gigawatts of NVIDIA systems</div>
+                        <div class="date">Aug 15, 2025</div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img src="/images/tech.jpg" alt="News">
+                    <div class="card-content">
+                        <div class="category">Product</div>
+                        <div class="title">New tools and resources to support families, and notifications to keep teens safe</div>
+                        <div class="date">Aug 6, 2025</div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img src="/images/back.jpg" alt="News">
+                    <div class="card-content">
+                        <div class="category">Product</div>
+                        <div class="title">Introducing ELD-4.5</div>
+                        <div class="date">Jul 12, 2025</div>
+                    </div>
+                </div>
             </div>
+            
         </section>
 
 </body>
