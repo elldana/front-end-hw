@@ -1,0 +1,121 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f9ff;
+    color: #1a1a1a;
+}
+
+#profileContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.icon-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#profileIcon img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #2196f3;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#profileName {
+    font-size: 14px;
+    color: #f7f7f7;
+
+}
+
+#profileMenu {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #ffffff;
+    border: 1px solid #bbdefb;
+    border-radius: 10px;
+    padding: 10px;
+    display: none;
+    flex-direction: column;
+    min-width: 160px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.profile-option {
+    display: block;
+    padding: 10px;
+    color: #1565c0;
+    border-radius: 8px;
+    transition: background 0.3s, color 0.3s;
+    cursor: pointer;
+}
+
+.profile-option:hover {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+}
+
+.avatar-img-label::before {
+    content: "Сменить аватар";
+}
+
+.exit-button::before {
+    content: "Выйти";
+}
+
+
+.create-account {
+    color: #1e88e5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.create-account:hover {
+    text-decoration: underline;
+}
+
+
+.login-container {
+    width: 400px;
+    margin: 100px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #0077cc;
+    margin-bottom: 20px;
+}
+
+.regis-input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.login-container button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-container button:hover {
+    background-color: #005fa3;
+}

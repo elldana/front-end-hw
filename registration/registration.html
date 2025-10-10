@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="../functions.js" defer></script>
+
+    <style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #f5f9ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .register-box {
+        background: #ffffff;
+        border-radius: 15px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 20px rgba(33, 150, 243, 0.3);
+        text-align: center;
+        width: 320px;
+    }
+
+    h2 {
+        color: #0d47a1;
+        margin-bottom: 20px;
+    }
+
+    .regis-input {
+        width: 100%;
+        padding: 10px 12px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #90caf9;
+        background-color: #f3f8ff;
+        color: #0d47a1;
+        outline: none;
+        transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .regis-input:focus {
+        border-color: #2196f3;
+        box-shadow: 0 0 5px rgba(33, 150, 243, 0.4);
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #42a5f5, #1e88e5);
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: transform 0.2s, box-shadow 0.3s;
+    }
+
+    p {
+        margin-top: 10px;
+        color: #1565c0;
+    }
+
+    a {
+        color: #1e88e5;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-box">
+        <h2>Регистрация</h2>
+        <input type="text" id="newUsername" placeholder="Введите логин" class="regis-input">
+        <input type="password" id="newPassword" placeholder="Введите пароль" class="regis-input">
+        <button onclick="createAccount()">Создать аккаунт</button>
+        <p>Уже есть аккаунт? <a class="create-account" href="login.html">Войти</a></p>
+
+    </div>
+</body>
+
+</html>
